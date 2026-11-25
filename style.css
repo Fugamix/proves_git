@@ -25,7 +25,7 @@ h1 { margin-bottom: 1rem; }
   grid-template-columns: repeat(4, 80px);
   gap: 10px;
   justify-content: center;
-  prova:prova
+  prova:prova (el segon commit)
 }
 
 .card {
